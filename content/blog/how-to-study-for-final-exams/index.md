@@ -1,5 +1,7 @@
 # How to Study for Final Exams: 10 Effective Tips to Improve Your Grades
 
+![elevated-view-of-students-writing-their-gcse-exam-3873457235.jpg]
+
 Final exam season can be one of the most stressful times of the academic year. Whether you are taking AP Calculus, AP Physics, Precalculus, Algebra, or a college-level STEM course, preparing effectively can make a significant difference in your final grade.
 
 However, studying for longer hours does not necessarily translate into better results. The key is to study strategically, identify your weaknesses, and develop a solid understanding of the material.
