@@ -1,3 +1,10 @@
+---
+title: "How to Study for Final Exams: 10 Effective Tips to Improve Your Grades"
+date: 2026-12-02
+draft: false
+params:
+  math: true
+---
 # How to Study for Final Exams: 10 Effective Tips to Improve Your Grades
 
 ![elevated-view-of-students-writing-their-gcse-exam-3873457235.jpg]
