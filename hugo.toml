@@ -4,6 +4,7 @@ languageCode = "en"
 
 enableRobotsTXT = true
 defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
 
 [pagination]
 pagerSize = 3
@@ -153,9 +154,9 @@ enable = true
 
 # Language selector visibility — set to true to hide in that location
 [params.languages.selector.disable]
-footer = false
-header = false
-mobileHeader = false
+footer = true
+header = true
+mobileHeader = true
 
 [languages]
 [languages.en]
@@ -224,7 +225,7 @@ weight = 4
 
 
 [languages.es]
-disabled = false
+disabled = true
 languageCode = 'es'
 languageDirection = 'ltr'
 languageName = 'Español'
